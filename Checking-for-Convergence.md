@@ -28,4 +28,4 @@ If you plot the hill height versus time, the hill heights should be decreasing w
   
   
 ### Check the relative height of basins  
-For a more aggressive/quantitative check, get the **Boltzmann thermal** average free energy of two minimas on your plot. Plot the difference of these averages as a function of time. The difference should be less than kT for converged simulations.  
+For a more aggressive/quantitative check, get the **Boltzmann thermal average** free energy of two minimas on your plot. Plot the difference of these averages as a function of time. The difference should be less than kT for converged simulations.  

@@ -1,5 +1,3 @@
-# Checking for convergence  
-
 There are several ways to go about this. You can do one or all ( to be completely sure that you have a converged result)  
 
 ### Check the shape of free energy curve  

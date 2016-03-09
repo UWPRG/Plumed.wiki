@@ -6,5 +6,5 @@ https://github.com/plumed/plumed2
 or the website  
 www.plumed.org  
 
-Plumed tutorial by the developers 
+Plumed tutorial by the developers   
 https://sites.google.com/site/plumedtutorial2010/
